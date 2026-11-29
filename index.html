@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Calisthenics">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<title>Calisthenics</title>
+<style>
+:root{
+  --bg:#0b0b0c; --surface:#161618; --surface2:#1f1f22; --line:#2a2a2e;
+  --text:#f3f3f1; --muted:#8b8b92; --accent:#d7ff3a; --accent-ink:#121400;
+  --warn:#ff5a3c; --radius:18px;
+  --safe-t:env(safe-area-inset-top); --safe-b:env(safe-area-inset-bottom);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;overscroll-behavior-y:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.num{font-variant-numeric:tabular-nums}
+#app{min-height:100vh;padding:calc(var(--safe-t) + 8px) 16px calc(var(--safe-b) + 32px);max-width:640px;margin:0 auto}
+
+/* header */
+.top{display:flex;align-items:center;gap:10px;min-height:48px;margin-bottom:8px}
+.back{width:40px;height:40px;border-radius:50%;background:var(--surface);display:grid;place-items:center;flex:none}
+.back svg{width:20px;height:20px}
+.crumb{color:var(--muted);font-size:13px;letter-spacing:.02em;text-transform:uppercase}
+h1{font-size:34px;line-height:1.05;margin:4px 0 14px;letter-spacing:-.02em;font-weight:800}
+h2{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:24px 0 10px;font-weight:600}
+
+/* cards */
+.card{background:var(--surface);border-radius:var(--radius);padding:16px;margin-bottom:10px;border:1px solid transparent}
+.card.tap:active{background:var(--surface2)}
+.card.done{border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+.row{display:flex;align-items:center;gap:12px}
+.grow{flex:1;min-width:0}
+.title{font-weight:700;font-size:18px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:14px;margin-top:2px}
+.chev{color:var(--muted);flex:none}
+.note{color:var(--muted);font-size:14px;margin:0 0 12px}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:99px;background:var(--surface2);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.pill.acc{background:var(--accent);color:var(--accent-ink)}
+
+/* continue card */
+.continue{background:var(--accent);color:var(--accent-ink)}
+.continue .sub{color:color-mix(in srgb,var(--accent-ink) 70%,transparent)}
+.continue .chev{color:var(--accent-ink)}
+
+/* week tabs */
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:0 -16px 16px;padding:0 16px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;padding:10px 16px;border-radius:99px;background:var(--surface);font-weight:700;font-size:15px}
+.tab.on{background:var(--text);color:var(--bg)}
+
+/* blocks */
+.blk-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
+.ex{padding:2px 0}
+.ex + .ex{border-top:1px solid var(--line);margin-top:10px;padding-top:12px}
+.ex-name{font-weight:700;font-size:17px}
+.ex-meta{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:3px}
+.big{font-size:26px;font-weight:800;letter-spacing:-.01em}
+.load{font-weight:700;color:var(--accent);font-size:15px}
+.exnote{color:var(--muted);font-size:14px}
+.sets{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.set{width:46px;height:46px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:16px;color:var(--muted)}
+.set.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.holdbtn{height:46px;padding:0 14px;border-radius:99px;background:var(--surface2);font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:6px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:54px;border-radius:16px;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:17px;margin-top:14px}
+.btn.ghost{background:var(--surface2);color:var(--text)}
+.btn.small{height:44px;font-size:15px;width:auto;padding:0 18px;margin:0}
+.minute{font-size:12px;font-weight:800;color:var(--muted);width:54px;flex:none;text-transform:uppercase;letter-spacing:.04em}
+.check{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;flex:none}
+.check.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.empty{color:var(--muted);text-align:center;padding:40px 10px}
+.link{color:var(--muted);font-size:14px;text-decoration:underline;text-underline-offset:3px;padding:10px;display:block;margin:12px auto 0}
+.del{color:var(--warn);font-weight:700;font-size:14px;padding:8px}
+
+/* overlay timers */
+.ov{position:fixed;inset:0;background:var(--bg);z-index:10;display:flex;flex-direction:column;
+  padding:calc(var(--safe-t) + 16px) 20px calc(var(--safe-b) + 20px)}
+.ov-label{font-size:15px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);text-align:center}
+.ov-mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px}
+.clock{font-size:min(34vw,180px);font-weight:800;line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.clock.hot{color:var(--warn)}
+.bar{height:6px;background:var(--surface2);border-radius:9px;overflow:hidden;width:100%;margin:18px 0 6px}
+.bar i{display:block;height:100%;background:var(--accent);width:0}
+.cur-name{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:18px}
+.cur-target{font-size:44px;font-weight:800;color:var(--accent);line-height:1}
+.next{color:var(--muted);font-size:16px;margin-top:22px}
+.ov-btns{display:flex;gap:10px}
+.ov-btns .btn{margin:0}
+.toast{position:fixed;left:16px;right:16px;bottom:calc(var(--safe-b) + 16px);background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:14px 16px;z-index:20;font-size:15px;max-width:600px;margin:0 auto}
+.toast b{color:var(--warn)}
+.toast.ok b{color:var(--accent)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<input type="file" id="file" accept=".txt,text/plain" hidden>
+<script src="parser.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
