@@ -1,0 +1,54 @@
+# EMOM v2
+recupero: 90
+riscaldamento: sì
+stretching: sì
+
+## Settimana
+
+### Push
+
+EMOM 12 alternato | rec 120
+- Push-up a diamante: 8
+- Dips su parallele o supporti: 8
+
+EMOM 12 alternato | rec 120
+- Pseudo Planche Push-up: 8
+- Pike Push-up: 6 | focus spalle
+
+EMOM 12 alternato | rec 120
+- Archer Push-up: 5 | per lato
+- Isometria gomiti a 90°: 20s
+
+Push-up inclinati: max
+
+### Pull
+
+EMOM 12 alternato | rec 120
+- Pull-up: 5
+- Australian Rows: 5
+
+EMOM 12 alternato | rec 120
+- Chin-up: 5
+- Biceps Extension: 5
+
+EMOM 12 alternato | rec 120
+- Trazioni esplosive: 3
+- Hold isometrico pull-up: 15s
+
+Pull-up presa larga: max | elastico 15kg
+
+### Core & Upper Body Endurance
+
+EMOM 12 alternato | rec 120
+- Leg Raises alla sbarra: 5
+- Plank to Push-up: 6
+
+EMOM 12 alternato | rec 120
+- Archer Push-up: 5 | per lato
+- Hollow Body Hold: 20s
+
+EMOM 12 alternato | rec 120
+- Dragon Flag: 5
+- Tuck Front Lever Hold: 15s
+
+Pull-up: max | elastico

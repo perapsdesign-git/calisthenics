@@ -1,0 +1,271 @@
+# Larosa Beginner
+riscaldamento: sì
+stretching: sì
+
+## Week 1
+recupero: 90
+serie: 3
+
+### Pull
+note: EL 6-7
+SUPERSET 4x
+- Hollow Body Position: 20s
+- Arch Body: 20s
+
+Pull ups: 3
+Chin ups: 4
+Australian Pull ups: 8-10
+
+### Push
+SUPERSET 4x
+- Tuck L-sit: 10s
+- Slow Eccentric Dip: 1 | 10" di eccentrica
+
+Decline Push ups: 5
+Push ups: 8
+
+SUPERSET
+- Push ups: 5
+- Incline Push ups: 5
+
+### Legs
+note: EL 7
+Bulgarian Split Squats: 6 | per gamba
+
+SUPERSET
+- Squat Jumps: 10
+- Air Squat Hold: 10s
+
+Wall Sit: 30s
+Calf Raises: 30
+
+### Pull + Push
+note: EL 7
+SUPERSET
+- Pull ups: 3
+- Straight-Arm Plank: 30s
+
+SUPERSET
+- Chin ups: 3
+- Diamond Push ups: 5
+
+SUPERSET
+- Pull up Chin Over the Bar Hold: 10s
+- Push ups: 5
+- Push up 90° Elbow Hold: 5s
+
+SUPERSET
+- Australian Pull ups: 8
+- Decline Push ups: 5
+
+## Week 2
+recupero: 90
+serie: 3
+
+### Pull
+SUPERSET 4x
+- Hollow Body Position: 20s
+- Arch Body: 20s
+
+SUPERSET
+- Pull ups: 3
+- Chin Over the Bar Hold: 5s
+
+SUPERSET
+- Chin ups: 4
+- Chin Over the Bar Hold: 5s
+
+Australian Pull ups: 10-12
+
+### Push
+SUPERSET 5x
+- Tuck L-sit: 15s
+- Slow Eccentric Dip: 1 | 15" di eccentrica
+
+SUPERSET
+- Decline Push ups: 5
+- Push ups: 5
+
+Push ups: 10
+Incline Push ups: 10
+
+### Legs
+Bulgarian Split Squats: 6 | per gamba
+
+SUPERSET
+- Squat Jumps: 10
+- Air Squat Hold: 10s
+
+SUPERSET
+- Wall Sit: 30s
+- Bodyweight Squats: 20
+
+SUPERSET
+- Calf Raises: 30
+- Isometric Calf Raises: 10s
+
+### Pull + Push
+SUPERSET
+- Pull ups: 3
+- Straight-Arm Plank: 30s
+
+SUPERSET
+- Chin ups: 3
+- Decline Push ups: 5
+
+SUPERSET
+- Pull up Chin Over the Bar Hold: 10s
+- Push ups: 5
+- Push up 90° Elbow Hold: 10s
+
+SUPERSET
+- Australian Pull ups: 8
+- Incline Push ups: 8
+
+## Week 3
+recupero: 75
+serie: 3
+
+### Pull
+SUPERSET 4x
+- Hollow Body Position: 30s
+- Arch Body: 30s
+
+SUPERSET
+- Pull ups: 3
+- Chin Over the Bar Hold: 5s
+
+Narrow Grip Pull ups: 3
+
+SUPERSET
+- Chin ups: 5
+- Chin Over the Bar Hold: 5s
+
+Australian Pull ups: 12
+
+### Push
+SUPERSET 5x
+- Tuck L-sit: 20s
+- Dips: 3
+- Slow Eccentric Dip: 1 | 10" di eccentrica
+
+Decline Push ups: 5
+
+SUPERSET
+- Diamond Push ups: 10
+- Straight-Arm Plank: 30s
+
+SUPERSET
+- Push ups: 5
+- Incline Push ups: 10
+
+### Legs
+Bulgarian Split Squats: 6 | per gamba
+
+SUPERSET
+- Squat Jumps: 10
+- Air Squat Hold: 20s
+
+SUPERSET
+- Wall Sit: 30s
+- Bodyweight Squats: 20
+
+SUPERSET
+- Calf Raises: 30
+- Isometric Calf Raises: 10s
+
+### Pull + Push
+SUPERSET
+- Pull ups: 3
+- Straight-Arm Plank: 30s
+
+SUPERSET
+- Narrow Grip Chin ups: 3
+- Diamond Push ups: 5
+
+SUPERSET
+- Pull up Chin Over the Bar Hold: 10s
+- Push ups: 5
+- Push up 90° Elbow Hold: 10s
+
+SUPERSET
+- Australian Pull ups: 8
+- Wide Grip Decline Push ups: 8
+
+## Week 4
+recupero: 75
+serie: 3
+
+### Pull
+SUPERSET 4x
+- Hollow Body Position: 30s
+- Arch Body: 30s
+- Hollow Body Position: 15s
+- Arch Body: 15s
+
+SUPERSET
+- Pull ups: 3
+- Chin Over the Bar Hold: 10s
+
+SUPERSET
+- Narrow Grip Pull ups: 3
+- Chin Over the Bar Hold: 10s
+
+SUPERSET
+- Chin ups: 5
+- Chin Over the Bar Hold: 10s
+
+SUPERSET
+- Australian Narrow Grip Pull ups: 8
+- Australian Pull ups: 8
+
+### Push
+SUPERSET 5x
+- Tuck L-sit: 30s
+- Dips: 5
+
+Decline Push ups: 8
+
+SUPERSET
+- Diamond Push ups: 5
+- Incline Push ups: 10
+
+SUPERSET
+- Straight-Arm Plank: 30s
+- Push ups: 5
+- Straight-Arm Plank: 15s
+
+### Legs
+Bulgarian Split Squats: 6 | per gamba
+
+SUPERSET
+- Squat Jumps: 10
+- Air Squat Hold: 30s
+
+SUPERSET
+- Wall Sit: 30s
+- Lunges: 10 | per gamba
+
+SUPERSET
+- Calf Raises: 30
+- Isometric Calf Raises: 10s
+- Calf Raises: 20
+
+### Pull + Push
+SUPERSET
+- Pull ups: 3
+- Straight-Arm Plank: 30s
+
+SUPERSET
+- Narrow Grip Chin ups: 3
+- Decline Push ups: 5
+- Diamond Push ups: 5
+
+SUPERSET
+- Pull up Chin Over the Bar Hold: 10s
+- Push ups: 5
+- Push up 90° Elbow Hold: 10s
+
+SUPERSET
+- Australian Pull ups: 8
+- Decline Wide Grip Push ups: 8

@@ -1,0 +1,45 @@
+# EMOM v3
+recupero: 90
+riscaldamento: sì
+stretching: sì
+
+## Settimana
+
+### Push
+EMOM 12 alternato | rec 120
+- Push-up a diamante: 8
+- Dips su parallele: 8
+
+EMOM 12 alternato | rec 120
+- Pseudo Planche Push-up: 8
+- Pike Push-up: 6
+
+EMOM 12 alternato | rec 120
+- Archer Push-up: 5 | per lato
+- Isometria gomiti a 90°: 20s
+
+Push-up inclinati: max
+
+### Pull
+EMOM 12
+- Pull Up: 5
+
+EMOM 12 alternato
+- Chin up: 5
+- Australian rows barra alta: 6
+
+EMOM 12
+- Wide Pull Up: 4
+
+### Push & Pull
+EMOM 12 alternato
+- Tuck Front Lever Hold: 6s
+- Tuck Planche Hold: 6s
+
+EMOM 12 alternato
+- Pull-up: 6
+- Pseudo Planche Push-up: 8
+
+EMOM 12 alternato
+- Australian Rows: 6
+- Dips su parallele: 10

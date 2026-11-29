@@ -1,0 +1,19 @@
+# EMOM v4 Full body
+recupero: 90
+riscaldamento: sì
+stretching: sì
+
+## Settimana
+
+### Full body
+EMOM 12 alternato
+- Front lever: 8s
+- Planche lean: 8s
+
+EMOM 12
+- Pull Up: 4
+- Dip: 8
+
+EMOM 12
+- Chin up: 4
+- Push Up: 8

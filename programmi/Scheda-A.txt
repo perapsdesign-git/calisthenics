@@ -1,0 +1,91 @@
+# Prog A
+recupero: 90
+riscaldamento: sì
+stretching: sì
+
+## A1
+
+### Push
+Inclined push up: 2x10
+Pseudo Planche Push-ups: 4x6 | box
+Planche Lean Hold: 4x12s
+Elevated One Arm PU: 4x6
+Dips: 4x15 +15kg
+Straight Bar Dips: 4x10
+Diamond push up: 4x15
+
+### Pull
+Chinup: 3x3
+Pull-ups al petto: 5x5
+Front Lever Hold: 3x8s
+Pull-up: 3x5 +10kg
+Narrow Grip Chin-ups: 4x10
+Wide Pull up: 4x6
+Body row barre alte: 3x10
+
+### Push & Pull
+Chinup: 3x8
+Muscle-up: 4x3
+HS Push-ups a muro: 3x4
+Pull-up: 5x5 +15kg
+Dips: 4x8 +25kg
+L-Sit Pull up: 3x8
+Diamond Push-ups: 4x10
+
+## A2
+
+### Push
+Inclined push up: 2x10
+Pseudo Planche Push-ups: 4x7 | box
+Planche Lean Hold: 4x12s
+Elevated One Arm PU: 4x7
+Dips: 4x15 +18kg
+Straight Bar Dips: 4x10
+Diamond push up: 4x15
+
+### Pull
+Chinup: 3x3
+Pull-ups al petto: 5x6
+Front Lever Hold: 3x8s
+Pull-up: 3x5 +12kg
+Narrow Grip Chin-ups: 4x11
+Wide Pull up: 4x6
+Body row barre alte: 3x10
+
+### Push & Pull
+Chinup: 3x8
+Muscle-up: 4x4
+HS Push-ups a muro: 3x4
+Pull-up: 5x5 +15kg
+Dips: 4x10 +25kg
+L-Sit Pull up: 3x8
+Diamond Push-ups: 4x12
+
+## A3
+
+### Push
+Inclined push up: 2x10
+Pseudo Planche Push-ups: 4x5 | 2" al top
+Planche Lean Hold: 4x12s
+Elevated One Arm PU: 4x8
+Dips: 4x15 +20kg
+Straight Bar Dips: 4x10
+Diamond push up: 4x15
+
+### Pull
+Chinup: 3x3
+Pull-ups al petto: 5x7
+Front Lever Hold: 3x8s
+Pull-up: 3x5 +15kg
+Narrow Grip Chin-up: 4x6 | 2" al top
+Wide Pull up: 4x6
+Body row barre alte: 3x10
+
+### Push & Pull
+Chinup: 3x8
+Muscle-up: 5x4
+HS Push-ups a muro: 3x4
+Pull-up: 5x5 +15kg
+Dips: 4x12 +25kg
+L-Sit Pull up: 3x8
+Diamond Push-ups: 4x15

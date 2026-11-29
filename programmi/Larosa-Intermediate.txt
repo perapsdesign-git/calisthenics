@@ -1,0 +1,327 @@
+# Larosa Intermediate
+riscaldamento: sì
+stretching: sì
+
+## Week 1
+recupero: 90
+serie: 3
+note: EL 7
+
+### Pull
+SUPERSET
+- Hollow Body Position: 30s
+- Arch Body: 30s
+- Hollow Body Position: 15s
+- Arch Body: 15s
+
+SUPERSET
+- Pull ups: 3
+- Chin Over the Bar Hold: 10s
+
+SUPERSET
+- Narrow Grip Pull ups: 3
+- Chin Over the Bar Hold: 10s
+
+SUPERSET
+- Chin ups: 5
+- Chin Over the Bar Hold: 10s
+
+SUPERSET
+- Australian Narrow Grip Pull ups: 8
+- Australian Pull ups: 8
+
+### Push
+
+SUPERSET 5x
+- Tuck L-sit: 30s
+- Dips: 5
+
+Decline Push ups: 8
+
+SUPERSET
+- Diamond Push ups: 5
+- Incline Push ups: 10
+
+SUPERSET
+- Straight-Arm Plank: 30s
+- Push ups: 5
+- Straight-Arm Plank: 30s
+
+### Legs
+Bulgarian Split Squats: 5 | per gamba
+
+SUPERSET
+- Squat Jumps: 10
+- Lunges: 10 | per gamba
+
+SUPERSET
+- Air Squat Hold: 30s
+- Wall Sit: 30s
+
+SUPERSET
+- Isometric Calf Raises: 15s
+- Calf Raises: 30
+- Isometric Calf Raises: 15s
+
+### Pull + Push
+SUPERSET
+- Pull ups: 3
+- Decline Push ups: 5
+
+SUPERSET
+- Narrow Grip Chin ups: 3
+- Diamond Push ups: 5
+
+SUPERSET
+- Pull up Chin Over the Bar Hold: 15s
+- Push ups: 5
+- Push up 90° Elbow Hold: 15s
+
+SUPERSET
+- Australian Pull ups: 8
+- Decline Wide Grip Push ups: 8
+
+## Week 2
+recupero: 90
+serie: 3
+
+### Pull
+SUPERSET
+- Hollow Body Position: 30s
+- Arch Body: 30s
+- Hollow Body Position: 15s
+- Arch Body: 15s
+
+SUPERSET
+- Pull ups: 3
+- Chin Over the Bar Hold: 10s
+
+SUPERSET
+- Narrow Grip Pull ups: 3
+- Chin Over the Bar Hold: 10s
+
+SUPERSET
+- Chin ups: 5
+- Chin Over the Bar Hold: 10s
+
+SUPERSET
+- Australian Narrow Grip Pull ups: 8
+- Australian Pull ups: 8
+
+### Push
+SUPERSET 5x
+- Tuck L-sit: 30s
+- Dips: 5
+
+Decline Push ups: 8
+
+SUPERSET
+- Diamond Push ups: 5
+- Incline Push ups: 10
+
+SUPERSET
+- Straight-Arm Plank: 30s
+- Push ups: 5
+- Straight-Arm Plank: 30s
+
+### Legs
+Bulgarian Split Squats: 5 | per gamba
+
+SUPERSET
+- Squat Jumps: 10
+- Lunges: 10 | per gamba
+
+SUPERSET
+- Air Squat Hold: 30s
+- Wall Sit: 45s
+
+SUPERSET
+- Isometric Calf Raises: 15s
+- Calf Raises: 30
+- Isometric Calf Raises: 15s
+
+### Pull + Push
+SUPERSET
+- Pull ups: 3
+- Decline Push ups: 5
+
+SUPERSET
+- Narrow Grip Chin ups: 3
+- Diamond Push ups: 5
+
+SUPERSET
+- Pull up Chin Over the Bar Hold: 15s
+- Push ups: 5
+- Push up 90° Elbow Hold: 15s
+
+SUPERSET
+- Australian Pull ups: 8
+- Decline Wide Grip Push ups: 8
+
+## Week 3
+recupero: 75
+serie: 3
+
+### Pull
+SUPERSET
+- Arch Body: 20s
+- Dragonflag: 5
+- Hollow Body Position: 20s
+- Arch Body: 20s
+
+SUPERSET
+- Pull ups to the chest: 5
+- Leg Raises: 5
+
+SUPERSET
+- Narrow Grip Pull ups: 5
+- Chin Over the Bar Hold: 10s
+
+Wide Pull ups: 8
+
+SUPERSET
+- Chin ups: 5
+- Chin Over the Bar Hold: 10s
+
+### Push
+Planche Lean Hold: 10s
+
+SUPERSET
+- Dips: 8
+- L-sit: 10s
+- Dips: 5
+
+SUPERSET
+- Straight Bar Dips: 8
+- Triceps Extension Push ups: 5
+
+SUPERSET
+- Decline Diamond Push ups: 8
+- Diamond Push ups: 8
+
+Incline Push ups: 15
+
+### Legs
+Bulgarian Split Squats: 6 | per gamba
+
+SUPERSET
+- Squat Jumps: 12
+- Lunges: 12 | per gamba
+
+SUPERSET
+- Air Squat Hold: 30s
+- Wall Sit: 30s
+- Bodyweight Squats: 15
+
+SUPERSET
+- Calf Raises: 30
+- Isometric Calf Raises: 15s
+- Calf Raises: 10
+
+### Pull + Push
+SUPERSET
+- Planche Lean: 6s
+- Front Lever Lean: 6s
+
+SUPERSET
+- Ice Cream Maker: 5
+- Ice Cream Maker Dips: 5
+
+SUPERSET
+- Biceps Extension on low bar: 10
+- Triceps Extension on low bar: 5
+
+SUPERSET
+- Pull ups: 5
+- Chin Over the Bar Hold: 20s
+- Decline V-Push ups: 8
+- Push up 90° Elbow Hold: 20s
+
+SUPERSET
+- Chin up Chin Over the Bar Hold: 20s
+- Diamond Push ups: 8
+- Push up 90° Elbow Hold: 20s
+
+## Week 4
+recupero: 75
+serie: 4
+
+### Pull
+SUPERSET
+- Arch Body: 20s
+- Dragonflag: 5
+- Hollow Body Position: 20s
+- Arch Body: 20s
+
+SUPERSET
+- Pull ups to the chest: 5
+- Leg Raises: 5
+
+SUPERSET
+- Narrow Grip Pull ups: 5
+- Chin Over the Bar Hold: 10s
+
+Wide Pull ups: 8
+
+SUPERSET
+- Chin ups: 5
+- Chin Over the Bar Hold: 10s
+
+### Push
+Planche Lean Hold: 10s
+
+SUPERSET
+- Dips: 8
+- L-sit: 10s
+- Dips: 5
+
+SUPERSET
+- Straight Bar Dips: 8
+- Triceps Extension Push ups: 5
+
+SUPERSET
+- Decline Diamond Push ups: 10
+- Diamond Push ups: 10
+
+Incline Push ups: 15
+
+### Legs
+Bulgarian Split Squats: 8 | per gamba
+
+SUPERSET
+- Pistol Squat: 5 | per gamba
+- Squat Jumps: 10
+
+SUPERSET
+- Air Squat Hold: 30s
+- Wall Sit: 30s
+- Bodyweight Squats: 15
+
+SUPERSET
+- Calf Raises: 30
+- Isometric Calf Raises: 15s
+- Calf Raises: 10
+
+### Pull + Push
+SUPERSET
+- Planche Lean: 6s
+- Front Lever Lean: 6s
+
+SUPERSET
+- Ice Cream Maker: 5
+- Ice Cream Maker Dips: 5
+
+SUPERSET
+- Biceps Extension on low bar: 10
+- Triceps Extension on low bar: 5
+
+SUPERSET
+- Pull ups: 8
+- Chin Over the Bar Hold: 20s
+- Decline V-Push ups: 8
+- Push up 90° Elbow Hold: 20s
+
+SUPERSET
+- Chin up Chin Over the Bar Hold: 20s
+- Diamond Push ups: 8
+- Push up 90° Elbow Hold: 20s

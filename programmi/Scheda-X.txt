@@ -1,0 +1,112 @@
+# Prog X
+recupero: 90
+riscaldamento: sì
+stretching: sì
+
+## X1
+
+### Push
+Inclined push-up: 2x10
+Chest-to-wall Handstand Hold: 4x20s
+Adv frog stand: 5x8s
+Wall HSPU: 5x3
+Pseudo Planche Push-ups: 5x7
+Dips: 4x10 +25kg
+Straight Bar Dips: 4x10
+Diamond Push-ups: 4x15
+
+### Pull
+Chinup: 3x3
+Pull-ups al petto: 5x5
+One Leg Front Lever Hold: 4x8s
+Pull-up: 4x5 +15kg
+Narrow Grip Chin-ups: 4x8
+Body row barre alte: 3x10
+Wide Pull-up: 3x6
+
+### Push & Pull
+Chinup: 3x8
+Muscle-up: 5x3
+Wall HSPU: 4x4
+Planche Lean Hold: 4x12s
+Pull-up: 5x5 +15kg
+Dips: 4x8 +25kg
+
+SUPERSET 3x
+- Push-ups parallele: 10
+- Body rows barre alte: 10
+
+L-Sit Pull-up: 3x6
+Diamond Push-ups: 4x12
+
+## X2
+
+### Push
+Inclined push-up: 2x10
+Wall HSPU: 5x3
+Adv frog stand: 5x10s
+Chest-to-wall Handstand Hold: 4x25s
+Pseudo Planche Push-ups: 5x8
+Dips: 4x10 +27.5kg
+Straight Bar Dips: 4x10
+Diamond Push-ups: 4x15
+
+### Pull
+Chinup: 3x3
+Pull-ups al petto: 5x6
+One Leg Front Lever Hold: 4x8s
+Pull-up: 4x5 +15kg
+Narrow Grip Chin-ups: 4x9
+Body row barre alte: 3x10
+Wide Pull-up: 3x6
+
+### Push & Pull
+Chinup: 3x8
+Muscle-up: 5x3
+Wall HSPU: 4x5
+Planche Lean Hold: 4x12s
+Pull-up: 5x5 +15kg
+Dips: 4x10 +25kg
+
+SUPERSET 3x
+- Push-ups parallele: 10
+- Body rows barre alte: 10
+
+L-Sit Pull-up: 3x6
+Diamond Push-ups: 4x12
+
+## X3
+
+### Push
+Inclined push-up: 2x10
+Chest-to-wall Handstand Hold: 4x30s
+Adv frog stand: 5x12s
+Wall HSPU: 6x3
+Pseudo Planche Push-ups piedi: 5x6 | 2" lean al top
+Dips: 4x10 +30kg
+Straight Bar Dips: 4x10
+Diamond Push-ups: 4x15
+
+### Pull
+Chinup: 3x3
+Pull-ups al petto: 5x7
+One Leg Front Lever Hold: 4x8s
+Pull-up: 4x5 +15kg
+Narrow Grip Chin-ups: 4x7 | 2" al top
+Body row barre alte: 3x10
+Wide Pull-up: 3x6
+
+### Push & Pull
+Chinup: 3x8
+Muscle-up: 4x3 | slow negative
+Wall HSPU: 5x4
+Planche Lean Hold: 4x12s
+Pull-up: 5x5 +15kg
+Dips: 4x12 +25kg
+
+SUPERSET 3x
+- Push-ups parallele: 10
+- Body rows barre alte: 10
+
+L-Sit Pull-up: 3x6
+Diamond Push-ups: 4x12

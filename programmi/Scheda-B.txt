@@ -1,0 +1,91 @@
+# Prog B
+recupero: 90
+riscaldamento: sì
+stretching: sì
+
+## B1
+
+### Push
+Inclined push up: 2x10
+Planche Lean PU on bars: 4x6
+Planche Lean Hold: 4x10s
+Frog stand to extend legs: 3x3 | bricks
+Dips: 4x15 +15kg
+Straight Bar Dips: 4x10
+Diamond push up: 4x15
+
+### Pull
+Chinup: 3x3
+Pull-ups al petto: 5x5
+Front Lever Hold: 3x8s
+Pull-up: 3x5 +10kg
+Narrow Grip Chin-ups: 4x10
+Wide Pull up: 4x6
+Body row barre alte: 3x10
+
+### Push & Pull
+Chinup: 3x8
+Muscle-up: 3x3
+Pike Push-ups 90°: 3x6
+Pull-up: 5x5 +15kg
+Dips: 4x8 +25kg
+L-Sit Pull up: 3x8
+Diamond Push-ups: 4x10
+
+## B2
+
+### Push
+Inclined push up: 2x10
+Planche Lean PU on bars: 4x7
+Planche Lean Hold: 4x12s
+Frog stand to extend legs: 3x3 | brick
+Dips: 4x15 +18kg
+Straight Bar Dips: 4x10
+Diamond push up: 4x15
+
+### Pull
+Chinup: 3x3
+Pull-ups al petto: 5x6
+Front Lever Hold: 3x8s
+Pull-up: 3x5 +12kg
+Narrow Grip Chin-ups: 4x11
+Wide Pull up: 4x6
+Body row barre alte: 3x10
+
+### Push & Pull
+Chinup: 3x8
+Muscle-up: 3x3
+Pike Push-ups 90°: 3x7
+Pull-up: 5x5 +15kg
+Dips: 4x10 +25kg
+L-Sit Pull up: 3x8
+Diamond Push-ups: 4x12
+
+## B3
+
+### Push
+Inclined push up: 2x10
+Planche Lean PU on bars: 4x8
+Planche Lean Hold: 4x15s
+Frog stand to extend legs: 3x3 | brick
+Dips: 4x15 +20kg
+Straight Bar Dips: 4x10
+Diamond push up: 4x15
+
+### Pull
+Chinup: 3x3
+Pull-ups al petto: 5x7
+Front Lever Hold: 3x8s
+Pull-up: 3x5 +15kg
+Narrow Grip Chin-up: 4x6 | 2" al top
+Wide Pull up: 4x6
+Body row barre alte: 3x10
+
+### Push & Pull
+Chinup: 3x8
+Muscle-up: 3x3
+Pike Push-ups 90°: 3x8
+Pull-up: 5x5 +15kg
+Dips: 4x12 +25kg
+L-Sit Pull up: 3x8
+Diamond Push-ups: 4x15
