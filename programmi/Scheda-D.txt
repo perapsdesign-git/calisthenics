@@ -1,4 +1,4 @@
-# Prog D
+# Scheda D
 recupero: 90
 riscaldamento: sì
 stretching: sì

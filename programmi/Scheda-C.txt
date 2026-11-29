@@ -1,4 +1,4 @@
-# Prog C
+# Scheda C
 recupero: 90
 riscaldamento: sì
 stretching: sì

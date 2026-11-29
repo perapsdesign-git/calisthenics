@@ -1,4 +1,4 @@
-# EMOM v4 Full body
+# EMOM Vers 4 (Full body)
 recupero: 90
 riscaldamento: sì
 stretching: sì

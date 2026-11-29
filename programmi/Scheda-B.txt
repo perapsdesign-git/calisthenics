@@ -1,4 +1,4 @@
-# Prog B
+# Scheda B
 recupero: 90
 riscaldamento: sì
 stretching: sì

@@ -1,4 +1,4 @@
-# EMOM v3
+# EMOM Vers 3
 recupero: 90
 riscaldamento: sì
 stretching: sì

@@ -1,4 +1,4 @@
-# Prog A
+# Scheda A
 recupero: 90
 riscaldamento: sì
 stretching: sì
