@@ -1,5 +1,5 @@
 // Cache dell'app per l'uso offline. Cambia VERSION a ogni aggiornamento.
-const VERSION = 'v1';
+const VERSION = 'v3';
 const SHELL = ['./', 'index.html', 'app.js', 'parser.js', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 

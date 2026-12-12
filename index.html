@@ -23,7 +23,7 @@
 html,body{margin:0;background:var(--bg);color:var(--text);
   font:16px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif;
   -webkit-font-smoothing:antialiased;overscroll-behavior-y:none}
-button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button{touch-action:manipulation;user-select:none;-webkit-user-select:none;font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 .num{font-variant-numeric:tabular-nums}
 #app{min-height:100vh;padding:calc(var(--safe-t) + 8px) 16px calc(var(--safe-b) + 32px);max-width:640px;margin:0 auto}
 
@@ -48,10 +48,6 @@ h2{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.06
 .pill{display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:99px;background:var(--surface2);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 .pill.acc{background:var(--accent);color:var(--accent-ink)}
 
-/* continue card */
-.continue{background:var(--accent);color:var(--accent-ink)}
-.continue .sub{color:color-mix(in srgb,var(--accent-ink) 70%,transparent)}
-.continue .chev{color:var(--accent-ink)}
 
 /* week tabs */
 .tabs{display:flex;gap:8px;overflow-x:auto;margin:0 -16px 16px;padding:0 16px;scrollbar-width:none}
