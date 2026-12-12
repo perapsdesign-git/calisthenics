@@ -156,18 +156,9 @@
   // ---------- Home ----------
   function renderHome() {
     const list = Object.values(programs);
-    const last = LS.get('last', null);
-    const lp = last && programs[last.pid];
-    const lday = lp?.weeks[last.w]?.days[last.d];
     let html = `<div class="top"><div class="crumb grow">Allenamento</div>
       <button class="del" style="color:var(--muted)" data-act="edit">${editMode ? 'Fine' : 'Modifica'}</button></div>
       <h1>Programmi</h1>`;
-    if (lday && !editMode) {
-      html += `<div class="card tap continue" data-act="open-day" data-pid="${last.pid}" data-w="${last.w}" data-d="${last.d}">
-        <div class="row"><div class="grow"><div class="sub" style="font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.06em">Riprendi</div>
-        <div class="title">${esc(lday.name)}</div><div class="sub">${esc(lp.name)} · ${esc(lp.weeks[last.w].name)}</div></div>
-        <span class="chev">${icon.chev}</span></div></div>`;
-    }
     if (!list.length) html += `<div class="empty">Nessun programma. Importa un file .txt con la tua scheda.</div>`;
     for (const p of list) {
       const days = p.weeks[0]?.days.length || 0;
@@ -211,7 +202,6 @@
 
   function renderDay(p) {
     const week = p.weeks[nav.w], day = week.days[nav.d], key = dayKey();
-    LS.set('last', { pid: nav.pid, w: nav.w, d: nav.d });
     let html = header(`${p.name} · ${week.name}`, true) + `<h1>${esc(day.name)}</h1>`;
     for (const n of day.notes) html += `<p class="note">${esc(n)}</p>`;
 
@@ -337,7 +327,14 @@
       timer.endAt += timer.phases[timer.idx].secs * 1000; timer.lastSec = null;
       return loop();
     }
-    timer.el.innerHTML = timer.view(ph, Math.max(0, rem), timer);
+    // la struttura si ridisegna solo a cambio fase o pausa: i pulsanti restano gli stessi nodi e il tocco non si perde
+    const key = timer.idx + '|' + timer.paused;
+    if (timer.key !== key) { timer.key = key; timer.el.innerHTML = timer.view(ph, timer); }
+    const r = Math.max(0, rem), d = timer.dyn(ph, r, timer);
+    const clock = timer.el.querySelector('[data-k=clock]');
+    if (clock) { if (clock.textContent !== d.clock) clock.textContent = d.clock; clock.classList.toggle('hot', d.hot); }
+    const bar = timer.el.querySelector('[data-k=bar]');
+    if (bar && d.bar != null) bar.style.width = Math.min(100, Math.max(0, d.bar * 100)) + '%';
     timer.raf = requestAnimationFrame(() => setTimeout(loop, 100));
   }
 
@@ -366,10 +363,11 @@
   function startRest(secs, day, key) {
     runTimer({
       phases: [{ secs, onSec: countdownBeeps, onEnd: gong }],
-      view: (ph, rem) => `
+      dyn: (ph, rem) => ({ clock: fmtClock(rem), hot: rem <= 3.05, bar: 1 - rem / ph.secs }),
+      view: () => `
         <div class="ov-label">Recupero</div>
-        <div class="ov-mid"><div class="clock num ${rem <= 3.05 ? 'hot' : ''}">${fmtClock(rem)}</div>
-          <div class="bar"><i style="width:${(1 - rem / ph.secs) * 100}%"></i></div>
+        <div class="ov-mid"><div class="clock num" data-k="clock"></div>
+          <div class="bar"><i data-k="bar"></i></div>
           <div class="next">Prossimo<br><b style="color:var(--text);font-size:19px">${esc(nextUp(day, key))}</b></div></div>
         <div class="ov-btns"><button class="btn ghost" data-t="minus">−15"</button><button class="btn ghost" data-t="plus">+15"</button></div>
         <div class="ov-btns" style="margin-top:10px"><button class="btn" data-t="skip">Salta</button></div>`
@@ -383,9 +381,10 @@
         { secs, label: name, onSec: countdownBeeps, onEnd: gong }
       ],
       onDone,
-      view: (ph, rem, t) => `
+      dyn: (ph, rem, t) => ({ clock: fmtClock(rem), hot: t.idx === 0 || rem <= 3.05 }),
+      view: (ph, t) => `
         <div class="ov-label">${t.idx === 0 ? 'Pronti' : 'Tenuta'}</div>
-        <div class="ov-mid"><div class="clock num ${t.idx === 0 || rem <= 3.05 ? 'hot' : ''}">${fmtClock(rem)}</div>
+        <div class="ov-mid"><div class="clock num" data-k="clock"></div>
           <div class="cur-name">${esc(name)}</div></div>
         <div class="ov-btns"><button class="btn ghost" data-t="stop">Annulla</button><button class="btn" data-t="skip">Fatto</button></div>`
     });
@@ -402,18 +401,21 @@
     runTimer({
       phases,
       onDone: () => { setDone(key, i, 1); render(); if (nextUp(day, key) !== 'Fine allenamento') startRest(b.rest, day, key); else toast('<b>Allenamento completato.</b>', 3000, true); },
-      view: (ph, rem, t) => {
+      dyn: (ph, rem) => ph.kind === 'prep'
+        ? { clock: fmtClock(rem), hot: true, bar: null }
+        : { clock: String(Math.ceil(rem)), hot: rem <= 3.05, bar: (ph.m + (1 - rem / 60)) / b.minutes },
+      view: (ph, t) => {
         if (ph.kind === 'prep') return `
           <div class="ov-label">EMOM ${b.minutes}' · si parte</div>
-          <div class="ov-mid"><div class="clock num hot">${fmtClock(rem)}</div>
+          <div class="ov-mid"><div class="clock num" data-k="clock"></div>
             <div class="cur-name">${fmtEx(exAt(0))}</div><div class="cur-target num">${fmtT(exAt(0))}</div></div>
           <div class="ov-btns"><button class="btn ghost" data-t="stop">Esci</button></div>`;
         const cur = exAt(ph.m), nxt = ph.m + 1 < b.minutes ? exAt(ph.m + 1) : null;
         const extra = cur.map(x => x.notes.join(' · ')).filter(Boolean).join(' · ');
         return `
           <div class="ov-label num">Minuto ${ph.m + 1} / ${b.minutes}${t.paused ? ' · pausa' : ''}</div>
-          <div class="bar"><i style="width:${((ph.m + (1 - rem / 60)) / b.minutes) * 100}%"></i></div>
-          <div class="ov-mid"><div class="clock num ${rem <= 3.05 ? 'hot' : ''}">${Math.ceil(rem)}</div>
+          <div class="bar"><i data-k="bar"></i></div>
+          <div class="ov-mid"><div class="clock num" data-k="clock"></div>
             <div class="cur-name">${fmtEx(cur)}</div><div class="cur-target num">${fmtT(cur)}</div>
             ${extra ? `<div class="sub">${esc(extra)}</div>` : ''}
             <div class="next">${nxt ? `Poi: ${nxt.map(x => esc(x.name) + ' ' + esc(fmtTarget(x.target))).join(' + ')}` : 'Ultimo minuto'}</div></div>
